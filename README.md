@@ -38,3 +38,13 @@ This project demonstrates the basic principles of logo design, colour selection,
 Logo Preview
 
 ![Brew & Bloom Café Logo](Screenshot_2026-10-09-22-11-02-87_99c04817c0de5652397fc8b56c3b3817.jpg)
+
+## Task 3:Business card Design
+###Project Name
+Buiness Card Design
+### Objective
+To create a professional and attractive business card.
+### Design Concept
+The business card is designd with a clean and professional layout.
+### Preview
+![Business Card](business-card.png)
